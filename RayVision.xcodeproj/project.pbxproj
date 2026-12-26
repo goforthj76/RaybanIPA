@@ -1,0 +1,269 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AAAAAAAAAAAAAAAAAAAAAA10 /* App/Assistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA1 /* App/Assistant.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA11 /* App/Glasses.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA2 /* App/Glasses.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA12 /* App/Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA3 /* App/Preferences.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA13 /* App/RayVision.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA4 /* App/RayVision.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA14 /* App/Senses.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA5 /* App/Senses.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA15 /* App/Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA6 /* App/Storage.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA16 /* Core/Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA7 /* Core/Logic.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA17 /* Core/Providers.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA8 /* Core/Providers.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA18 /* Core/Sets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAAA9 /* Core/Sets.swift */; };
+		AAAAAAAAAAAAAAAAAAAAAA1A /* MWDATCore in Frameworks */ = {isa = PBXBuildFile; productRef = AAAAAAAAAAAAAAAAAAAAAAAE /* MWDATCore */; };
+		AAAAAAAAAAAAAAAAAAAAAA1B /* MWDATCamera in Frameworks */ = {isa = PBXBuildFile; productRef = AAAAAAAAAAAAAAAAAAAAAAAF /* MWDATCamera */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AAAAAAAAAAAAAAAAAAAAAAA1 /* App/Assistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Assistant.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA2 /* App/Glasses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Glasses.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA3 /* App/Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Preferences.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA4 /* App/RayVision.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/RayVision.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA5 /* App/Senses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Senses.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA6 /* App/Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Storage.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA7 /* Core/Logic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Logic.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA8 /* Core/Providers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Providers.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA9 /* Core/Sets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Sets.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAAA /* RayVision.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = RayVision.app; sourceTree = BUILT_PRODUCTS; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAAAAAAAAAAAAAAAAAAAAA1C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAAAAAAAAAAAAAAAAAAAAA1A /* MWDATCore in Frameworks */,
+				AAAAAAAAAAAAAAAAAAAAAA1B /* MWDATCamera in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AAAAAAAAAAAAAAAAAAAAAAAB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAAAA /* RayVision.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAAAC /* RayVision */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAAA1 /* App/Assistant.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA2 /* App/Glasses.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA3 /* App/Preferences.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA4 /* App/RayVision.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA5 /* App/Senses.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA6 /* App/Storage.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA7 /* Core/Logic.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA8 /* Core/Providers.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAA9 /* Core/Sets.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAAB /* Products */,
+			);
+			name = RayVision;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAAAAAAAAAAAAAAAAAAAAA21 /* RayVision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAA20 /* Build configuration list for PBXNativeTarget "RayVision" */;
+			buildPhases = (
+				AAAAAAAAAAAAAAAAAAAAAA19 /* Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA1C /* Frameworks */,
+				AAAAAAAAAAAAAAAAAAAAAA1D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RayVision;
+			packageProductDependencies = (
+				AAAAAAAAAAAAAAAAAAAAAAAE /* MWDATCore */,
+				AAAAAAAAAAAAAAAAAAAAAAAF /* MWDATCamera */,
+			);
+			productName = RayVision;
+			productReference = AAAAAAAAAAAAAAAAAAAAAAAA /* RayVision.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAAAAAAAAAAAAAAAAAAAAA25 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+			};
+			buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAA24 /* Build configuration list for PBXProject "RayVision" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AAAAAAAAAAAAAAAAAAAAAAAC /* RayVision */;
+			packageReferences = (
+				AAAAAAAAAAAAAAAAAAAAAAAD /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */,
+			);
+			productRefGroup = AAAAAAAAAAAAAAAAAAAAAAAB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAAAAAAAAAAAAAAAAAAAAA21 /* RayVision */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAAAAAAAAAAAAAAAAAAAAA1D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAAAAAAAAAAAAAAAAAAAAA19 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAAAAAAAAAAAAAAAAAAAAA10 /* App/Assistant.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA11 /* App/Glasses.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA12 /* App/Preferences.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA13 /* App/RayVision.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA14 /* App/Senses.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA15 /* App/Storage.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA16 /* Core/Logic.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA17 /* Core/Providers.swift in Sources */,
+				AAAAAAAAAAAAAAAAAAAAAA18 /* Core/Sets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AAAAAAAAAAAAAAAAAAAAAA1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RayVision.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				META_APP_ID = 0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RayVision;
+				PRODUCT_NAME = RayVision;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AAAAAAAAAAAAAAAAAAAAAA1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RayVision.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				META_APP_ID = 0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RayVision;
+				PRODUCT_NAME = RayVision;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AAAAAAAAAAAAAAAAAAAAAA22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AAAAAAAAAAAAAAAAAAAAAA23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAAAAAAAAAAAAAAAAAAAAA20 /* Build configuration list for PBXNativeTarget "RayVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAAAAAAAAAAAAAAAAAAAA1E /* Debug */,
+				AAAAAAAAAAAAAAAAAAAAAA1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAAAAAAAAAAAAAAAAAAAAA24 /* Build configuration list for PBXProject "RayVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAAAAAAAAAAAAAAAAAAAAA22 /* Debug */,
+				AAAAAAAAAAAAAAAAAAAAAA23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AAAAAAAAAAAAAAAAAAAAAAAD /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/meta/meta-wearables-dat-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 1.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AAAAAAAAAAAAAAAAAAAAAAAE /* MWDATCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AAAAAAAAAAAAAAAAAAAAAAAD /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCore;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAAF /* MWDATCamera */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AAAAAAAAAAAAAAAAAAAAAAAD /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCamera;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AAAAAAAAAAAAAAAAAAAAAA25 /* Project object */;
+}

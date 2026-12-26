@@ -1,0 +1,33 @@
+name: Build RayVision
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ipa:
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select newest installed Xcode
+        run: |
+          python3 - <<'PY'
+          import glob,os,re
+          apps=glob.glob('/Applications/Xcode_*.app')
+          if apps:
+              app=max(apps,key=lambda p: tuple(map(int,re.findall(r'\d+',p.split('_',1)[1].split('.app')[0].split('_')[0]))))
+              with open(os.environ['GITHUB_ENV'],'a') as f:
+                  print('DEVELOPER_DIR='+app+'/Contents/Developer',file=f)
+          PY
+      - run: bash build-ipa.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RayVision-unsigned
+          path: dist/*.ipa
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,28 @@
+name: RayVision
+options:
+  deploymentTarget:
+    iOS: "18.0"
+packages:
+  DAT:
+    url: https://github.com/meta/meta-wearables-dat-ios
+    exactVersion: 1.2.0
+targets:
+  RayVision:
+    type: application
+    platform: iOS
+    sources: [App, Core]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.RayVision
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_ENTITLEMENTS: RayVision.entitlements
+        INFOPLIST_FILE: Info.plist
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: 1
+        META_APP_ID: "0"
+    dependencies:
+      - package: DAT
+        product: MWDATCore
+      - package: DAT
+        product: MWDATCamera
