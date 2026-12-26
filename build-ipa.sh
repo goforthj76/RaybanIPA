@@ -22,7 +22,7 @@ for name in RayVision RayVision-LiveContainer; do
   app="$temp/$name/Payload/RayVision.app"
   ditto "$temp/build/Build/Products/Release-iphoneos/RayVision.app" "$app"
   test -x "$app/RayVision"
-  xcrun lipo -verify_arch arm64 "$app/RayVision"
+  xcrun lipo "$app/RayVision" -verify_arch arm64
   plutil -lint "$app/Info.plist"
   test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$app/Info.plist")" = "$identifier"
   for lib in MWDATCore MWDATCamera; do
